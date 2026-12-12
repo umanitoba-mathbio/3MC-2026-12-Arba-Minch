@@ -44,7 +44,7 @@ All files are also accessible directly in the [GitHub repository](https://github
 
 **Mathematical Modelling in Days of LLMs and genAI**
 
-- [Material page](julien-arino/) · [GitHub folder](https://github.com/umanitoba-mathbio/3MC-2026-12-Arba-Minch/tree/main/julien-arino)
+- [Course web page](https://julien-arino.github.io/2026-Arba-Minch-course/) · [GitHub repository](https://github.com/julien-arino/2026-Arba-Minch-course)
 {% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/julien-arino/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
 {% endunless %}{% endif %}{% endfor %}{% endcapture %}{% assign course_list = course_list | strip %}{% if course_list != "" %}
 
