@@ -19,7 +19,8 @@ All files are also accessible directly in the [GitHub repository](https://github
 **Mathematical Modelling as an Investigation Tool**
 
 - [Material page](stephanie-portet/) · [GitHub folder](https://github.com/umanitoba-mathbio/3MC-2026-12-Arba-Minch/tree/main/stephanie-portet)
-{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/stephanie-portet/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
+- [Lecture 1: Introduction to Mathematical Modelling — Workflow and Basic Concepts](stephanie-portet/Portet_2026_1.pdf)
+{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/stephanie-portet/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' or file.name == 'Portet_2026_1.pdf' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
 {% endunless %}{% endif %}{% endfor %}{% endcapture %}{% assign course_list = course_list | strip %}{% if course_list != "" %}
 
 <ul>
