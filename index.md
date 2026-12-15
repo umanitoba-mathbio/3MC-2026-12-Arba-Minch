@@ -118,3 +118,14 @@ All files are also accessible directly in the [GitHub repository](https://github
 {{ course_list }}
 </ul>
 {% endif %}
+
+---
+
+## Projects
+
+- [Data-driven dynamical modeling, machine learning, and model predictive control for phytosanitary protection of mango (*Mangifera indica*) orchards in Ethiopia](projects/mango-disease-modeling-ethiopia.html)
+- [Integrated dynamical modeling, machine learning, and optimal control frameworks for eradicating enset bacterial wilt (*Xanthomonas vasicola* pv. *musacearum*) in Southern Ethiopia](projects/enset-bacterial-wilt-ethiopia.html)
+- [Mathematical modeling and machine learning for predicting and controlling of antimicrobial resistant food born bacteria along the dairy value chain in Ethiopia](projects/amr-dairy-value-chain-ethiopia.html)
+- [Mathematical modeling, machine learning, and optimal control frameworks for mitigating soil acidity impacts on barley (*Hordeum vulgare* L.) production in Ethiopia](projects/soil-acidity-barley-ethiopia.html)
+- [Mathematical modelling of climate and human mobility effects on spatial malaria transmission in Ethiopia](projects/malaria-climate-mobility-ethiopia.html)
+- [Modelling optimal configurations of interventions for cost-effective malaria elimination in Cameroon](projects/malaria-elimination-cameroon.html)
