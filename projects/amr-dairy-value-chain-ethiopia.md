@@ -10,7 +10,7 @@ layout: default
   <thead>
     <tr>
       <th style="text-align: left">Name</th>
-      <th style="text-align: left">Mulualem Ambaw Endalew <em>(from filename; not listed in source PDF)</em></th>
+      <th style="text-align: left">Mulualem Ambaw Endalew</th>
     </tr>
   </thead>
 </table>
