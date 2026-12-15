@@ -6,13 +6,35 @@ layout: default
 
 ## Proposers
 
-| Name | Role / Title | Affiliation | Contact |
-| :--- | :--- | :--- | :--- |
-| Dr. Yibekal Walle, Ph.D. | Principal Investigator (PI) — Mathematical Epidemiology, Optimal Control & Spatial Epidemiology | University of Gondar | `yibekalw@gmail.com` |
-| Dr. Shitie G., Ph.D. | Co-PI (Phytopathology) — Zoologist | Arba Minch University, Department of Biology | `shitie.g@amu.edu.et` |
-| Dr. Eyaya F., Ph.D. | Co-PI (Computation) — PINNs, Deep Vision, Spatial Analytics & Computation | Dept. of Mathematics, Arba Minch Univ. | `eyaya.f@amu.edu.et` |
-| Dr. Teshome B., PhD. | Co-Investigator (GIS) — Machine Learning, Agro-GIS Mapping & Numerical Computation | Dept. of Mathematics, Arba Minch Univ. | `teshome.b@amu.edu.et` |
-| Dr. Simeneh H., PhD. | Co-Investigator (Extension) — Machine Learning, Optimal Control & Operations Research | Dept. of Mathematics, Arba Minch Univ. | `simeneh.h@amu.edu.et` |
+| Name | Dr. Yibekal Walle, Ph.D. |
+| :--- | :--- |
+| **Role / Title** | Principal Investigator (PI) — Mathematical Epidemiology, Optimal Control & Spatial Epidemiology |
+| **Affiliation** | University of Gondar |
+| **Contact** | `yibekalw@gmail.com` |
+
+| Name | Dr. Shitie G., Ph.D. |
+| :--- | :--- |
+| **Role / Title** | Co-PI (Phytopathology) — Zoologist |
+| **Affiliation** | Arba Minch University, Department of Biology |
+| **Contact** | `shitie.g@amu.edu.et` |
+
+| Name | Dr. Eyaya F., Ph.D. |
+| :--- | :--- |
+| **Role / Title** | Co-PI (Computation) — PINNs, Deep Vision, Spatial Analytics & Computation |
+| **Affiliation** | Dept. of Mathematics, Arba Minch Univ. |
+| **Contact** | `eyaya.f@amu.edu.et` |
+
+| Name | Dr. Teshome B., PhD. |
+| :--- | :--- |
+| **Role / Title** | Co-Investigator (GIS) — Machine Learning, Agro-GIS Mapping & Numerical Computation |
+| **Affiliation** | Dept. of Mathematics, Arba Minch Univ. |
+| **Contact** | `teshome.b@amu.edu.et` |
+
+| Name | Dr. Simeneh H., PhD. |
+| :--- | :--- |
+| **Role / Title** | Co-Investigator (Extension) — Machine Learning, Optimal Control & Operations Research |
+| **Affiliation** | Dept. of Mathematics, Arba Minch Univ. |
+| **Contact** | `simeneh.h@amu.edu.et` |
 
 ## Background and Motivation
 

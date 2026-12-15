@@ -6,9 +6,11 @@ layout: default
 
 ## Proposer
 
-| Name | Role / Title | Affiliation | Contact |
-| :--- | :--- | :--- | :--- |
-| Dr Taiwo Mobolaji Adegoke | Postdoctoral Fellow, Malaria Research Capacity Development Consortium (MARCAD-Plus) | Biotechnology Centre, University of Yaounde I, Nkolbisson, Yaounde, Cameroon | Email: `adegoketaiwom@gmail.com`; Tel: `+237 653 798 095`; Postal: Biotechnology Centre, University of Yaounde I, BP 8094, Yaounde, Cameroon |
+| Name | Dr Taiwo Mobolaji Adegoke |
+| :--- | :--- |
+| **Role / Title** | Postdoctoral Fellow, Malaria Research Capacity Development Consortium (MARCAD-Plus) |
+| **Affiliation** | Biotechnology Centre, University of Yaounde I, Nkolbisson, Yaounde, Cameroon |
+| **Contact** | Email: `adegoketaiwom@gmail.com`; Tel: `+237 653 798 095`; Postal: Biotechnology Centre, University of Yaounde I, BP 8094, Yaounde, Cameroon |
 
 ## Background and Motivation
 
