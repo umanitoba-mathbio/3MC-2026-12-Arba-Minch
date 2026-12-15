@@ -6,9 +6,11 @@ layout: default
 
 ## Proposer
 
-| Name | Role / Title | Affiliation | Contact |
-| :--- | :--- | :--- | :--- |
-| Sileshi Sintayehu Sharbayta, PhD | Assistant Professor of Mathematics | Department of Mathematics, Hawassa University, Ethiopia | `sileshisharbayta@gmail.com` |
+| Name | Sileshi Sintayehu Sharbayta, PhD |
+| :--- | :--- |
+| **Role / Title** | Assistant Professor of Mathematics |
+| **Affiliation** | Department of Mathematics, Hawassa University, Ethiopia |
+| **Contact** | `sileshisharbayta@gmail.com` |
 
 ## Background and Motivation
 

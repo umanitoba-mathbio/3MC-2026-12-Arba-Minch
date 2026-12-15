@@ -6,9 +6,11 @@ layout: default
 
 ## Proposer
 
-| Name | Role / Title | Affiliation | Contact |
-| :--- | :--- | :--- | :--- |
-| Mulualem Ambaw Endalew *(from filename; not listed in source PDF)* | — | — | — |
+| Name | Mulualem Ambaw Endalew *(from filename; not listed in source PDF)* |
+| :--- | :--- |
+| **Role / Title** | — |
+| **Affiliation** | — |
+| **Contact** | — |
 
 ## Background and Motivation
 

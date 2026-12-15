@@ -6,13 +6,35 @@ layout: default
 
 ## Proposers
 
-| Name | Role / Title | Affiliation | Contact |
-| :--- | :--- | :--- | :--- |
-| Shetie Gatew | Associate Professor of Earth and Environmental Sciences | AMU | Email: `shetie.gatew@amu.edu.et`; Cell: `+251904852420` |
-| Semeneh Hunachew | Assistant Professor of Operations Research | AMU | — |
-| Eyaya Fekadie | Assistant Professor of Computational Mathematics | AMU | — |
-| Teshome Bayileyegn | Assistant Professor of Computational Mathematics | AMU | — |
-| Yibekal Wale | Assistant Professor of Mathematical Modelling | UOG | — |
+| Name | Shetie Gatew |
+| :--- | :--- |
+| **Role / Title** | Associate Professor of Earth and Environmental Sciences |
+| **Affiliation** | AMU |
+| **Contact** | Email: `shetie.gatew@amu.edu.et`; Cell: `+251904852420` |
+
+| Name | Semeneh Hunachew |
+| :--- | :--- |
+| **Role / Title** | Assistant Professor of Operations Research |
+| **Affiliation** | AMU |
+| **Contact** | — |
+
+| Name | Eyaya Fekadie |
+| :--- | :--- |
+| **Role / Title** | Assistant Professor of Computational Mathematics |
+| **Affiliation** | AMU |
+| **Contact** | — |
+
+| Name | Teshome Bayileyegn |
+| :--- | :--- |
+| **Role / Title** | Assistant Professor of Computational Mathematics |
+| **Affiliation** | AMU |
+| **Contact** | — |
+
+| Name | Yibekal Wale |
+| :--- | :--- |
+| **Role / Title** | Assistant Professor of Mathematical Modelling |
+| **Affiliation** | UOG |
+| **Contact** | — |
 
 ## Background and Motivation
 
