@@ -16,25 +16,21 @@ layout: default
 | :--- | :--- |
 | **Role / Title** | Assistant Professor of Operations Research |
 | **Affiliation** | AMU |
-| **Contact** | — |
 
 | Name | Shitie Gatew |
 | :--- | :--- |
 | **Role / Title** | Associate Professor of Earth and Environmental Science |
 | **Affiliation** | AMU |
-| **Contact** | — |
 
 | Name | Teshome Bayileyegn |
 | :--- | :--- |
 | **Role / Title** | Assistant Professor of Computational Mathematics |
 | **Affiliation** | AMU |
-| **Contact** | — |
 
 | Name | Yibekal Wale |
 | :--- | :--- |
 | **Role / Title** | Assistant Professor of Mathematical Modelling |
 | **Affiliation** | UOG |
-| **Contact** | — |
 
 ## Background and Motivation
 
