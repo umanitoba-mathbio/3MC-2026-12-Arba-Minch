@@ -7,5 +7,6 @@ Course material for the [3MC-PIMS-SIMONS Summer School on Mathematical Modelling
 ## Slides
 
 - [Lecture 1: Introduction to Mathematical Modelling — Workflow and Basic Concepts](Portet_2026_1.pdf)
+- [Lecture 2: Writing a Model](Portet_2026_2.pdf)
 
 [Back to main page](../)
