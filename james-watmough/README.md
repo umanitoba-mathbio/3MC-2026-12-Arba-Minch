@@ -2,8 +2,14 @@
 
 **Mini-course 4** — Prof James Watmough (University of New Brunswick, Canada)
 
-Course material for the [3MC-PIMS-SIMONS Summer School on Mathematical Modelling and Emerging Tools](https://natural-sciences.nwu.ac.za/paa/3MC-PIMS-SIMONS-Summer-School-2026/Mini-Courses) (Arba Minch University, 14–24 December 2026).
+My main objective with this four-lecture sequence is to introduce some of the core concepts of epidemiological and immunological models. The first lecture starts with a few simple stochastic processes and ode models from population dynamics and subsequent lectures use these as a framework for the classic models for disease-transmission, viral dynamics, and immune dynamics. Throughout the lectures you will gain a better understanding of the processes behind the terms we see in classic models and give some meaning to parameters appearing in the models. This will help you in all stages of model design and analysis, as I will illustrate with a few simple case studies. In the interest of accessibility, the lectures focus on the construction and simulation of models and gloss over the underlying mathematical theories. No prior knowledge of stochastic processes is assumed, but some knowledge of probability theory is helpful.
+
+## Material
+
+- [GitHub folder](https://github.com/umanitoba-mathbio/3MC-2026-12-Arba-Minch/tree/main/james-watmough)
 
 Material will be added here.
 
-[Back to main page](../)
+---
+
+[Back to main page](../) · [3MC Mini-Courses page](https://natural-sciences.nwu.ac.za/paa/3MC-PIMS-SIMONS-Summer-School-2026/Mini-Courses)

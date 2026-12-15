@@ -2,11 +2,16 @@
 
 **Mini-course 3** — Prof Julien Arino (University of Manitoba, Canada)
 
-Course material for the [3MC-PIMS-SIMONS Summer School on Mathematical Modelling and Emerging Tools](https://natural-sciences.nwu.ac.za/paa/3MC-PIMS-SIMONS-Summer-School-2026/Mini-Courses) (Arba Minch University, 14–24 December 2026).
+In January 2020, I published a paper titled “Mathematical epidemiology in a data-rich world”. It is interesting that this feels like an eternity ago: since then, we had a pandemic and LLMs emerged as transformational tools. In this course, I will explore how LLMs and genAI can be used in the modelling process, using mostly examples from epidemiology. I will focus on the use of tools that do not require a subscription and can be run on small machines.
+
+## Material
 
 Slides, code and course material are hosted on the dedicated course web page:
 
-- **Course web page:** https://julien-arino.github.io/2026-Arba-Minch-course/
-- **GitHub repository:** https://github.com/julien-arino/2026-Arba-Minch-course
+- [Course web page](https://julien-arino.github.io/2026-Arba-Minch-course/)
+- [Course GitHub repository](https://github.com/julien-arino/2026-Arba-Minch-course)
+- [GitHub folder (this repository)](https://github.com/umanitoba-mathbio/3MC-2026-12-Arba-Minch/tree/main/julien-arino)
 
-[Back to main page](../)
+---
+
+[Back to main page](../) · [3MC Mini-Courses page](https://natural-sciences.nwu.ac.za/paa/3MC-PIMS-SIMONS-Summer-School-2026/Mini-Courses)

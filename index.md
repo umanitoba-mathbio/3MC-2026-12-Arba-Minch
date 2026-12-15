@@ -16,9 +16,8 @@ All files are also accessible directly in the [GitHub repository](https://github
 
 ### Mini-course 1: Prof Stephanie Portet
 
-**Mathematical Modelling as an Investigation Tool**
+**[Mathematical Modelling as an Investigation Tool](stephanie-portet/)**
 
-- [Material page](stephanie-portet/) · [GitHub folder](https://github.com/umanitoba-mathbio/3MC-2026-12-Arba-Minch/tree/main/stephanie-portet)
 - [Lecture 1: Introduction to Mathematical Modelling — Workflow and Basic Concepts](stephanie-portet/Portet_2026_1.pdf)
 - [Lecture 2: Writing a Model](stephanie-portet/Portet_2026_2.pdf)
 {% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/stephanie-portet/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' or file.name == 'Portet_2026_1.pdf' or file.name == 'Portet_2026_2.pdf' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
@@ -31,9 +30,7 @@ All files are also accessible directly in the [GitHub repository](https://github
 
 ### Mini-course 2: Prof Sophie Dabo
 
-**Introduction to Statistical and Machine Learning**
-
-- [Material page](sophie-dabo/) · [GitHub folder](https://github.com/umanitoba-mathbio/3MC-2026-12-Arba-Minch/tree/main/sophie-dabo)
+**[Introduction to Statistical and Machine Learning](sophie-dabo/)**
 {% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/sophie-dabo/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
 {% endunless %}{% endif %}{% endfor %}{% endcapture %}{% assign course_list = course_list | strip %}{% if course_list != "" %}
 
@@ -44,9 +41,10 @@ All files are also accessible directly in the [GitHub repository](https://github
 
 ### Mini-course 3: Prof Julien Arino
 
-**Mathematical Modelling in Days of LLMs and genAI**
+**[Mathematical Modelling in Days of LLMs and genAI](julien-arino/)**
 
-- [Course web page](https://julien-arino.github.io/2026-Arba-Minch-course/) · [GitHub repository](https://github.com/julien-arino/2026-Arba-Minch-course)
+- [Course web page](https://julien-arino.github.io/2026-Arba-Minch-course/)
+- [GitHub repository](https://github.com/julien-arino/2026-Arba-Minch-course)
 {% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/julien-arino/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
 {% endunless %}{% endif %}{% endfor %}{% endcapture %}{% assign course_list = course_list | strip %}{% if course_list != "" %}
 
@@ -57,9 +55,7 @@ All files are also accessible directly in the [GitHub repository](https://github
 
 ### Mini-course 4: Prof James Watmough
 
-**Introduction to Mathematical Epidemiology and Immunology**
-
-- [Material page](james-watmough/) · [GitHub folder](https://github.com/umanitoba-mathbio/3MC-2026-12-Arba-Minch/tree/main/james-watmough)
+**[Introduction to Mathematical Epidemiology and Immunology](james-watmough/)**
 {% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/james-watmough/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
 {% endunless %}{% endif %}{% endfor %}{% endcapture %}{% assign course_list = course_list | strip %}{% if course_list != "" %}
 
@@ -70,9 +66,7 @@ All files are also accessible directly in the [GitHub repository](https://github
 
 ### Mini-course 5: Prof Mohammed Yiha Dawed
 
-**Introduction to Mathematical Ecology and Analysis**
-
-- [Material page](mohammed-yiha-dawed/) · [GitHub folder](https://github.com/umanitoba-mathbio/3MC-2026-12-Arba-Minch/tree/main/mohammed-yiha-dawed)
+**[Introduction to Mathematical Ecology and Analysis](mohammed-yiha-dawed/)**
 {% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/mohammed-yiha-dawed/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
 {% endunless %}{% endif %}{% endfor %}{% endcapture %}{% assign course_list = course_list | strip %}{% if course_list != "" %}
 
@@ -83,9 +77,7 @@ All files are also accessible directly in the [GitHub repository](https://github
 
 ### Mini-course 6: Prof Legesse Lemecha Obsu
 
-**An Introduction to Optimal Control Theory and Its Applications in Public Health and Ecology**
-
-- [Material page](legesse-lemecha-obsu/) · [GitHub folder](https://github.com/umanitoba-mathbio/3MC-2026-12-Arba-Minch/tree/main/legesse-lemecha-obsu)
+**[An Introduction to Optimal Control Theory and Its Applications in Public Health and Ecology](legesse-lemecha-obsu/)**
 {% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/legesse-lemecha-obsu/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
 {% endunless %}{% endif %}{% endfor %}{% endcapture %}{% assign course_list = course_list | strip %}{% if course_list != "" %}
 
@@ -96,9 +88,7 @@ All files are also accessible directly in the [GitHub repository](https://github
 
 ### Mini-course 7: Prof Patrick Tchepmo Djomegni
 
-**Structured Models in Biology**
-
-- [Material page](patrick-tchepmo-djomegni/) · [GitHub folder](https://github.com/umanitoba-mathbio/3MC-2026-12-Arba-Minch/tree/main/patrick-tchepmo-djomegni)
+**[Structured Models in Biology](patrick-tchepmo-djomegni/)**
 {% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/patrick-tchepmo-djomegni/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
 {% endunless %}{% endif %}{% endfor %}{% endcapture %}{% assign course_list = course_list | strip %}{% if course_list != "" %}
 
@@ -109,9 +99,7 @@ All files are also accessible directly in the [GitHub repository](https://github
 
 ### Mini-course 8: Prof Mohammed Abebe
 
-**Introduction to Python for Machine Learning**
-
-- [Material page](mohammed-abebe/) · [GitHub folder](https://github.com/umanitoba-mathbio/3MC-2026-12-Arba-Minch/tree/main/mohammed-abebe)
+**[Introduction to Python for Machine Learning](mohammed-abebe/)**
 {% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/mohammed-abebe/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
 {% endunless %}{% endif %}{% endfor %}{% endcapture %}{% assign course_list = course_list | strip %}{% if course_list != "" %}
 
