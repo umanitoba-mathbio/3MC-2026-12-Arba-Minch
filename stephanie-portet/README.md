@@ -1,11 +1,15 @@
 # Mathematical Modelling as an Investigation Tool
 
-**Mini-course 1** — Prof Stephanie Portet (University of Manitoba, Canada)
+**Mini-course 1** — Professor Stéphanie Portet (University of Manitoba, Canada)
 
-Course material for the [3MC-PIMS-SIMONS Summer School on Mathematical Modelling and Emerging Tools](https://natural-sciences.nwu.ac.za/paa/3MC-PIMS-SIMONS-Summer-School-2026/Mini-Courses) (Arba Minch University, 14–24 December 2026).
+Mathematical modelling has become an indispensable tool for investigating complex biological systems, formalizing hypotheses, and making quantitative predictions. This four-part lecture series provides an accessible introduction to the foundational concepts of mathematical biology by guiding attendees through the complete modelling cycle. We will begin by discussing the standard modelling workflow and basic concepts, followed by the practical steps of translating biological mechanisms into mathematical equations. We will then explore the mathematical analysis of Ordinary Differential Equation (ODE) models to understand and predict system dynamics. Finally, the series will cover how to bridge the gap between theory and observation by linking models to empirical data through model calibration and selection. Throughout the lectures, theoretical and methodological concepts will be illustrated using concrete, real-world examples drawn from ecology, epidemiology, and cellular and molecular biology.
 
-## Slides
+## Material
 
+- [GitHub folder](https://github.com/umanitoba-mathbio/3MC-2026-12-Arba-Minch/tree/main/stephanie-portet)
 - [Lecture 1: Introduction to Mathematical Modelling — Workflow and Basic Concepts](Portet_2026_1.pdf)
+- [Lecture 2: Writing a Model](Portet_2026_2.pdf)
 
-[Back to main page](../)
+---
+
+[Back to main page](../) · [3MC Mini-Courses page](https://natural-sciences.nwu.ac.za/paa/3MC-PIMS-SIMONS-Summer-School-2026/Mini-Courses)
