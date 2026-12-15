@@ -12,6 +12,15 @@ layout: default
 | **Affiliation** | Department of Mathematics, Hawassa University, Ethiopia |
 | **Contact** | `sileshisharbayta@gmail.com` |
 
+## Participants
+
+- **Leader:** Dr. Cédric Iverdon Hameni Nkwayep, North-West University, South Africa ([iverdcedric@gmail.com](mailto:iverdcedric@gmail.com))
+- Dr. ABDRAMANE ANNOUR SAAD, University of N'Djamena, Chad ([annoursaadabdramane31@gmail.com](mailto:annoursaadabdramane31@gmail.com))
+- Belaneh Gobore, Arba Minch University, Ethiopia
+- Tilahun Bedaso, Arba Minch University, Ethiopia
+- Yilikal Tesfaye, Arba Minch University, Ethiopia
+- Abebaw Miskir, Arba Minch University, Ethiopia
+
 ## Background and Motivation
 
 Malaria transmission in Ethiopia is highly heterogeneous, with substantial variation between locations and across seasons. This heterogeneity is influenced by climatic conditions, particularly temperature and rainfall, as well as differences in population movement between areas with different levels of malaria transmission. Human mobility can connect high- and low-transmission areas and may therefore influence the spatial distribution of malaria cases and the effectiveness of locally implemented control measures.

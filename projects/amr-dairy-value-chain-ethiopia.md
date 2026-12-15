@@ -15,6 +15,15 @@ layout: default
   </thead>
 </table>
 
+## Participants
+
+- **Leader:** Dr Mulualem Ambaw Endalew, Ethiopian Institute of Agricultural Research, Addis Ababa University ([haamulualem@gmail.com](mailto:haamulualem@gmail.com))
+- Emmanuel ASMAH, Pan African University Institute for Basic Sciences Technology and Innovation (PAUSTI), Kenya ([smahemmanuel611@gmail.com](mailto:smahemmanuel611@gmail.com))
+- Miss Cecilia Adongo, Strathmore University, Kenya ([ceciliaanne8082@gmail.com](mailto:ceciliaanne8082@gmail.com))
+- Teshale Fikiwu, Arba Minch University, Ethiopia
+- Tselot Gebreyes, Arba Minch University, Ethiopia
+- Yidnekachew Mare, Arba Minch University, Ethiopia
+
 ## Background and Motivation
 
 Antimicrobial resistance (AMR) is a major One Health challenge at the interface of human, animal, food and environmental health. Antimicrobial-resistant bacteria can circulate between livestock, animal-source foods, humans and the environment, requiring integrated surveillance and coordinated interventions across sectors [1–3]. Milk and milk products are particularly important because contamination can occur at multiple points, including production, collection, transportation, processing, storage and marketing.

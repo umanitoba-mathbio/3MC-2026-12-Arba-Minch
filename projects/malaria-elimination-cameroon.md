@@ -12,6 +12,15 @@ layout: default
 | **Affiliation** | Biotechnology Centre, University of Yaounde I, Nkolbisson, Yaounde, Cameroon |
 | **Contact** | Email: `adegoketaiwom@gmail.com`; Tel: `+237 653 798 095`; Postal: Biotechnology Centre, University of Yaounde I, BP 8094, Yaounde, Cameroon |
 
+## Participants
+
+- **Leader:** Mr Mohamed Alhaj, University of Johannesburg, South Africa ([ms2815857@gmail.com](mailto:ms2815857@gmail.com))
+- Dr Addis Beleke, Arba Minch University, Ethiopia
+- Mr Robert Maina, Strathmore University, Kenya ([mureithi@strathmore.edu](mailto:mureithi@strathmore.edu))
+- Mr Thembinkosi Zulu, North-West University, South Africa ([thembinkosithobeka2@gmail.com](mailto:thembinkosithobeka2@gmail.com))
+- Shumatir Yohannis, Arba Minch University, Ethiopia
+- Dr Abayneh Tunje, Arba Minch University, Ethiopia
+
 ## Background and Motivation
 
 Malaria remains one of the most important public-health challenges in sub-Saharan Africa. Cameroon continues to experience substantial malaria morbidity and mortality, particularly among children under five years of age and pregnant women. The country has been classified among the high-burden, high-impact malaria countries because of its considerable contribution to regional and global malaria cases and deaths.

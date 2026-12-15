@@ -32,6 +32,15 @@ layout: default
 | **Role / Title** | Assistant Professor of Mathematical Modelling |
 | **Affiliation** | UOG |
 
+## Participants
+
+- **Leader:** Dr Temesgen, Wollega University, Ethiopia
+- Miss Fundile Sindy Nyaweni, Nelson Mandela University, South Africa ([fundilecindynyaweni@gmail.com](mailto:fundilecindynyaweni@gmail.com))
+- Dr. Teshome Bayileyegn Matebie, Arba Minch University, Ethiopia ([teshome.bayleyegn@amu.edu.et](mailto:teshome.bayleyegn@amu.edu.et))
+- Temesgen Tilahun, Arba Minch University, Ethiopia
+- Nuriye Makima, Arba Minch University, Ethiopia
+- Mekdes Minjav, Arba Minch University, Ethiopia
+
 ## Background and Motivation
 
 Mango (*Mangifera indica*) is one of the most vital horticultural crops in Ethiopia, playing a pivotal role in rural livelihoods, household nutrition, and agricultural commercialization (Mansoor et al., 2023). Major producing regions—including the Great Rift Valley, Southern Ethiopia, Southwestern humid zones, and parts of Oromia and Amhara—possess favorable agro-ecological conditions for high-yield fruit production (Chala et al., 2013). The crop serves as a critical source of income for smallholder farmers, supports local market supply chains, and holds significant potential for export trade (Belay et al., 2026).
