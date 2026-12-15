@@ -11,6 +11,15 @@ Slides, code and course material are hosted on the dedicated course web page:
 - [Course web page](https://julien-arino.github.io/2026-Arba-Minch-course/)
 - [Course GitHub repository](https://github.com/julien-arino/2026-Arba-Minch-course)
 
+### Slides and bibliography
+
+- [Lecture 1: Neural networks, LLMs and genAI: a brief theoretical overview](https://julien-arino.github.io/2026-Arba-Minch-course/SLIDES/L01-NN-LLM-theory.pdf)
+- [Lecture 2: Neural networks, LLMs and genAI: computational aspects](https://julien-arino.github.io/2026-Arba-Minch-course/SLIDES/L02-NN-LLM-computation.pdf)
+- [Lecture 3: Some case studies (part 1)](https://julien-arino.github.io/2026-Arba-Minch-course/SLIDES/L03-case-studies-1.pdf)
+- [Lecture 4: Some case studies (part 2)](https://julien-arino.github.io/2026-Arba-Minch-course/SLIDES/L04-case-studies-2.pdf)
+- [Lecture L∞: Do's and don'ts of using genAI in research](https://julien-arino.github.io/2026-Arba-Minch-course/SLIDES/Linf-dos-and-donts.pdf)
+- [Course bibliography](https://julien-arino.github.io/2026-Arba-Minch-course/SLIDES/course-bibliography.pdf) ([BibTeX](https://julien-arino.github.io/2026-Arba-Minch-course/SLIDES/course-bibliography.bib))
+
 ---
 
 [Back to main page](../) · [3MC Mini-Courses page](https://natural-sciences.nwu.ac.za/paa/3MC-PIMS-SIMONS-Summer-School-2026/Mini-Courses)
