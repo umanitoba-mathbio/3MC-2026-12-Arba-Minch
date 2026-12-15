@@ -6,9 +6,9 @@ layout: default
 
 **14–24 December 2026 · Arba Minch University, Arba Minch, Ethiopia**
 
-This site hosts course material for the [3MC-PIMS-SIMONS Summer School 2026](https://natural-sciences.nwu.ac.za/paa/3MC-PIMS-SIMONS-Summer-School-2026). For the full schedule, course descriptions, and logistics, please refer to the official [Program](https://natural-sciences.nwu.ac.za/paa/3MC-PIMS-SIMONS-Summer-School-2026/Program) and [Mini-Courses](https://natural-sciences.nwu.ac.za/paa/3MC-PIMS-SIMONS-Summer-School-2026/Mini-Courses) pages.
+This site hosts course material for the [3MC-PIMS-SIMONS Summer School 2026](https://natural-sciences.nwu.ac.za/paa/3MC-PIMS-SIMONS-Summer-School-2026). For the full schedule, course descriptions and logistics, please refer to the official [Programme](https://natural-sciences.nwu.ac.za/paa/3MC-PIMS-SIMONS-Summer-School-2026/Program) and [Mini-Courses](https://natural-sciences.nwu.ac.za/paa/3MC-PIMS-SIMONS-Summer-School-2026/Mini-Courses) pages.
 
-All files are also accessible directly in the [GitHub repository](https://github.com/umanitoba-mathbio/3MC-2026-12-Arba-Minch), where you can browse folders, clone the repository, or download an archive using the links in the sidebar.
+All files are also accessible directly in the [GitHub repository](https://github.com/umanitoba-mathbio/3MC-2026-12-Arba-Minch), where you can browse folders, clone the repository or download an archive using the links in the sidebar.
 
 ---
 
