@@ -66,7 +66,9 @@ All files are also accessible directly in the [GitHub repository](https://github
 
 **James Watmough**  
 [Introduction to Mathematical Epidemiology and Immunology](james-watmough/)
-{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/james-watmough/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
+
+- [Lecture 1: Simple Stochastic Processes and Associated ODE Models](james-watmough/ethiopia2026-lec1.pdf)
+{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/james-watmough/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' or file.name == 'ethiopia2026-lec1.pdf' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
 {% endunless %}{% endif %}{% endfor %}{% endcapture %}{% assign course_list = course_list | strip %}{% if course_list != "" %}
 
 <ul>
