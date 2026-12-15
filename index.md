@@ -17,7 +17,7 @@ All files are also accessible directly in the [GitHub repository](https://github
 
 <div id="panel-courses" class="tab-panel active" role="tabpanel" aria-labelledby="tab-courses" markdown="1">
 
-### Mini-course 1: Prof Stephanie Portet
+### Mini-course 1: Stéphanie Portet
 
 **[Mathematical Modelling as an Investigation Tool](stephanie-portet/)**
 
@@ -31,7 +31,7 @@ All files are also accessible directly in the [GitHub repository](https://github
 </ul>
 {% endif %}
 
-### Mini-course 2: Prof Sophie Dabo
+### Mini-course 2: Sophie Dabo
 
 **[Introduction to Statistical and Machine Learning](sophie-dabo/)**
 {% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/sophie-dabo/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
@@ -42,7 +42,7 @@ All files are also accessible directly in the [GitHub repository](https://github
 </ul>
 {% endif %}
 
-### Mini-course 3: Prof Julien Arino
+### Mini-course 3: Julien Arino
 
 **[Mathematical Modelling in Days of LLMs and genAI](julien-arino/)**
 
@@ -56,7 +56,7 @@ All files are also accessible directly in the [GitHub repository](https://github
 </ul>
 {% endif %}
 
-### Mini-course 4: Prof James Watmough
+### Mini-course 4: James Watmough
 
 **[Introduction to Mathematical Epidemiology and Immunology](james-watmough/)**
 {% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/james-watmough/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
@@ -67,7 +67,7 @@ All files are also accessible directly in the [GitHub repository](https://github
 </ul>
 {% endif %}
 
-### Mini-course 5: Prof Mohammed Yiha Dawed
+### Mini-course 5: Mohammed Yiha Dawed
 
 **[Introduction to Mathematical Ecology and Analysis](mohammed-yiha-dawed/)**
 {% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/mohammed-yiha-dawed/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
@@ -78,7 +78,7 @@ All files are also accessible directly in the [GitHub repository](https://github
 </ul>
 {% endif %}
 
-### Mini-course 6: Prof Legesse Lemecha Obsu
+### Mini-course 6: Legesse Lemecha Obsu
 
 **[An Introduction to Optimal Control Theory and Its Applications in Public Health and Ecology](legesse-lemecha-obsu/)**
 {% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/legesse-lemecha-obsu/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
@@ -89,7 +89,7 @@ All files are also accessible directly in the [GitHub repository](https://github
 </ul>
 {% endif %}
 
-### Mini-course 7: Prof Patrick Tchepmo Djomegni
+### Mini-course 7: Patrick Tchepmo Djomegni
 
 **[Structured Models in Biology](patrick-tchepmo-djomegni/)**
 {% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/patrick-tchepmo-djomegni/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
@@ -100,7 +100,7 @@ All files are also accessible directly in the [GitHub repository](https://github
 </ul>
 {% endif %}
 
-### Mini-course 8: Prof Mohammed Abebe
+### Mini-course 8: Mohammed Abebe
 
 **[Introduction to Python for Machine Learning](mohammed-abebe/)**
 {% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/mohammed-abebe/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>

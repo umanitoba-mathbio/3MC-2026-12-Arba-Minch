@@ -1,6 +1,6 @@
 # Introduction to Statistical and Machine Learning
 
-**Mini-course 2** — Prof Sophie Dabo (University of Lille, France)
+**Mini-course 2** — Sophie Dabo (University of Lille, France)
 
 This course offers an introduction to statistical and machine learning, integrating principles from classical estimation theory with contemporary approaches to predictive modeling. The curriculum systematically develops from mathematical statistical inference, including probability theory, properties of estimators, and parametric/non-parametric model fitting, toward fundamental supervised and unsupervised learning methodologies. By combining formal theoretical analysis with applied components, the course provides students with the conceptual and methodological framework necessary to interpret, assess, and implement learning algorithms in practical applications. Prior exposure to machine learning is not assumed; however, basic knowledge of probability and linear algebra is recommended.
 

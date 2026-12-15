@@ -1,6 +1,6 @@
 # Introduction to Mathematical Epidemiology and Immunology
 
-**Mini-course 4** — Prof James Watmough (University of New Brunswick, Canada)
+**Mini-course 4** — James Watmough (University of New Brunswick, Canada)
 
 My main objective with this four-lecture sequence is to introduce some of the core concepts of epidemiological and immunological models. The first lecture starts with a few simple stochastic processes and ode models from population dynamics and subsequent lectures use these as a framework for the classic models for disease-transmission, viral dynamics, and immune dynamics. Throughout the lectures you will gain a better understanding of the processes behind the terms we see in classic models and give some meaning to parameters appearing in the models. This will help you in all stages of model design and analysis, as I will illustrate with a few simple case studies. In the interest of accessibility, the lectures focus on the construction and simulation of models and gloss over the underlying mathematical theories. No prior knowledge of stochastic processes is assumed, but some knowledge of probability theory is helpful.
 

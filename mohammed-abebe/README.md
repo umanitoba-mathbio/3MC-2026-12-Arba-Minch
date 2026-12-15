@@ -1,6 +1,6 @@
 # Introduction to Python for Machine Learning
 
-**Mini-course 8** — Prof Mohammed Abebe (Arba Minch University, Ethiopia)
+**Mini-course 8** — Mohammed Abebe (Arba Minch University, Ethiopia)
 
 This three-session lecture series introduces Python as a practical environment for mathematical modelling, scientific computing, data analysis, and introductory machine learning. It is designed primarily for participants who may be familiar with concepts such as vectors, matrices, functions, statistics, and optimization but have limited experience implementing these ideas in Python.
 
