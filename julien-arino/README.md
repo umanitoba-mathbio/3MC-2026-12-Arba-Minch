@@ -10,7 +10,6 @@ Slides, code and course material are hosted on the dedicated course web page:
 
 - [Course web page](https://julien-arino.github.io/2026-Arba-Minch-course/)
 - [Course GitHub repository](https://github.com/julien-arino/2026-Arba-Minch-course)
-- [GitHub folder (this repository)](https://github.com/umanitoba-mathbio/3MC-2026-12-Arba-Minch/tree/main/julien-arino)
 
 ---
 
