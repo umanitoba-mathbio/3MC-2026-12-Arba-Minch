@@ -6,8 +6,14 @@ layout: default
 
 ## Proposer
 
-| Name | Mulualem Ambaw Endalew *(from filename; not listed in source PDF)* |
-| :--- | :--- |
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left">Name</th>
+      <th style="text-align: left">Mulualem Ambaw Endalew <em>(from filename; not listed in source PDF)</em></th>
+    </tr>
+  </thead>
+</table>
 
 ## Background and Motivation
 
