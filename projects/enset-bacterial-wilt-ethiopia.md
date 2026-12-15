@@ -36,6 +36,14 @@ layout: default
 | **Affiliation** | Dept. of Mathematics, Arba Minch Univ. |
 | **Contact** | `simeneh.h@amu.edu.et` |
 
+## Participants
+
+- **Leader:** Dr Yibekal Wale, University of Gondar, Ethiopia ([yibekalw@gmail.com](mailto:yibekalw@gmail.com))
+- Ms Lesego Masilela, Sefako Makgatho Health Sciences University, South Africa ([lesego05masilela@gmail.com](mailto:lesego05masilela@gmail.com))
+- Beddagab Habtewold, Arba Minch University, Ethiopia
+- Aynalem Girma, Arba Minch University, Ethiopia
+- Tariku Tesfaye, Arba Minch University, Ethiopia
+
 ## Background and Motivation
 
 **Focus Domain:** Enset Bacterial Wilt (EBW) Phytosanitary Dynamics & Control

@@ -32,6 +32,15 @@ layout: default
 | **Role / Title** | Assistant Professor of Mathematical Modelling |
 | **Affiliation** | UOG |
 
+## Participants
+
+- **Leader:** Dr Fikra Shiferaw
+- Dr Eyaya Fekadie Anley, Arba Minch University, Ethiopia ([eyaya.fekadie@amu.edu.et](mailto:eyaya.fekadie@amu.edu.et))
+- Mrs FANKEP Sylviane, University of Yaoundé 1, Cameroon ([fankep@gmail.com](mailto:fankep@gmail.com))
+- Mr Muhammad Shafii Abubakar, Sefako Makgatho Health Sciences University, South Africa ([habubaqar@gmail.com](mailto:habubaqar@gmail.com))
+- Dance Yilima, Arba Minch University, Ethiopia
+- Banchiwosen Berhena, Arba Minch University, Ethiopia
+
 ## Background and Motivation
 
 Soil acidity has emerged as one of the most pressing agricultural challenges in the highlands of South Ethiopia, where it significantly undermines crop productivity and food security (Agegnehu et al., 2019). Recent studies estimate that more than 44% of Ethiopia’s farmland is affected by soil acidity, with the highland regions being the most severely impacted (Fageria & Baligar, 2008; Tirfessa et al., 2017). This widespread problem is largely attributed to natural weathering of parent materials, continuous cropping without adequate nutrient replenishment, and the misuse of fertilizers, particularly ammonium-based inputs that exacerbate soil acidification over time (Tirfessa et al., 2020).
