@@ -10,9 +10,12 @@ This site hosts course material for the [3MC-PIMS-SIMONS Summer School 2026](htt
 
 All files are also accessible directly in the [GitHub repository](https://github.com/umanitoba-mathbio/3MC-2026-12-Arba-Minch), where you can browse folders, clone the repository or download an archive using the links in the sidebar.
 
----
+<div class="tab-bar" role="tablist" aria-label="Main sections">
+  <button id="tab-courses" class="tab-button active" role="tab" aria-selected="true" aria-controls="panel-courses" data-tab="courses" type="button">Course Material</button>
+  <button id="tab-projects" class="tab-button" role="tab" aria-selected="false" aria-controls="panel-projects" data-tab="projects" type="button">Projects</button>
+</div>
 
-## Mini-Courses
+<div id="panel-courses" class="tab-panel active" role="tabpanel" aria-labelledby="tab-courses" markdown="1">
 
 ### Mini-course 1: Prof Stephanie Portet
 
@@ -108,9 +111,9 @@ All files are also accessible directly in the [GitHub repository](https://github
 </ul>
 {% endif %}
 
----
+</div>
 
-## Projects
+<div id="panel-projects" class="tab-panel" role="tabpanel" aria-labelledby="tab-projects" markdown="1">
 
 1. [Mathematical modeling and machine learning for predicting and controlling of antimicrobial resistant food born bacteria along the dairy value chain in Ethiopia](projects/amr-dairy-value-chain-ethiopia.html)
 2. [Mathematical modelling of climate and human mobility effects on spatial malaria transmission in Ethiopia](projects/malaria-climate-mobility-ethiopia.html)
@@ -118,3 +121,45 @@ All files are also accessible directly in the [GitHub repository](https://github
 4. [Data-driven dynamical modeling, machine learning, and model predictive control for phytosanitary protection of mango (*Mangifera indica*) orchards in Ethiopia](projects/mango-disease-modeling-ethiopia.html)
 5. [Mathematical modeling, machine learning, and optimal control frameworks for mitigating soil acidity impacts on barley (*Hordeum vulgare* L.) production in Ethiopia](projects/soil-acidity-barley-ethiopia.html)
 6. [Modelling optimal configurations of interventions for cost-effective malaria elimination in Cameroon](projects/malaria-elimination-cameroon.html)
+
+</div>
+
+<script>
+(function () {
+  var buttons = document.querySelectorAll('.tab-button');
+  var panels = {
+    courses: document.getElementById('panel-courses'),
+    projects: document.getElementById('panel-projects')
+  };
+
+  function activateTab(name, updateHash) {
+    if (!panels[name]) name = 'courses';
+    buttons.forEach(function (btn) {
+      var isActive = btn.getAttribute('data-tab') === name;
+      btn.classList.toggle('active', isActive);
+      btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
+    });
+    Object.keys(panels).forEach(function (key) {
+      panels[key].classList.toggle('active', key === name);
+    });
+    if (updateHash && window.history && window.history.replaceState) {
+      var hash = name === 'courses' ? window.location.pathname : '#' + name;
+      window.history.replaceState(null, '', hash);
+    }
+  }
+
+  buttons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      activateTab(btn.getAttribute('data-tab'), true);
+    });
+  });
+
+  function syncFromHash() {
+    var hash = window.location.hash.replace('#', '');
+    activateTab(hash === 'projects' ? 'projects' : 'courses', false);
+  }
+
+  window.addEventListener('hashchange', syncFromHash);
+  syncFromHash();
+})();
+</script>

@@ -1,0 +1,49 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+.tab-bar {
+  display: flex;
+  gap: 0.25rem;
+  border-bottom: 1px solid #e5e5e5;
+  margin: 1.5rem 0 1.25rem 0;
+  padding: 0;
+}
+
+.tab-button {
+  appearance: none;
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  padding: 0.5rem 1rem;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #666;
+  cursor: pointer;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.tab-button:hover {
+  color: #222;
+}
+
+.tab-button.active {
+  color: #222;
+  border-bottom-color: #267cb9;
+}
+
+.tab-button:focus-visible {
+  outline: 2px solid #267cb9;
+  outline-offset: 2px;
+}
+
+.tab-panel {
+  display: none;
+}
+
+.tab-panel.active {
+  display: block;
+}
