@@ -1,6 +1,6 @@
 # Mathematical Modelling in Days of LLMs and genAI
 
-**Mini-course 3** — Julien Arino (University of Manitoba, Canada)
+**Mini-course 3** — Professor Julien Arino (University of Manitoba, Canada)
 
 In January 2020, I published a paper titled “Mathematical epidemiology in a data-rich world”. It is interesting that this feels like an eternity ago: since then, we had a pandemic and LLMs emerged as transformational tools. In this course, I will explore how LLMs and genAI can be used in the modelling process, using mostly examples from epidemiology. I will focus on the use of tools that do not require a subscription and can be run on small machines.
 

@@ -1,6 +1,6 @@
 # Introduction to Mathematical Ecology and Analysis
 
-**Mini-course 5** — Mohammed Yiha Dawed (Hawassa University, Ethiopia)
+**Mini-course 5** — Professor Mohammed Yiha Dawed (Hawassa University, Ethiopia)
 
 The aim of this mini course is to offer an introduction to mathematical ecology through the development and analysis of mathematical models in order to comprehend ecosystems. This course starts off with basics in ecology and uses of mathematics in ecology modeling and follows up with classical growth models in population which include the exponential, logistic, Gompertz, and theta-logistic models. Models of interacting species such as predator prey model, competition, and mutualism models are discussed next. Finally, the study of spatial ecology is included through the use of patch (meta population), reaction diffusion, and advection diffusion models.
 
