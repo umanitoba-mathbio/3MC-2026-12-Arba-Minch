@@ -104,7 +104,9 @@ All files are also accessible directly in the [GitHub repository](https://github
 
 **Patrick Tchepmo Djomegni**  
 [Structured Models in Biology](patrick-tchepmo-djomegni/)
-{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/patrick-tchepmo-djomegni/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
+
+- [Lecture 1: Introduction, motivating applications, derivation of McKendrick–von Foerster equation](patrick-tchepmo-djomegni/Structured%20Models%20in%20Biology%20-%20Part%20I.pdf)
+{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/patrick-tchepmo-djomegni/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' or file.name == 'Structured Models in Biology - Part I.pdf' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
 {% endunless %}{% endif %}{% endfor %}{% endcapture %}{% assign course_list = course_list | strip %}{% if course_list != "" %}
 
 <ul>
