@@ -4,6 +4,7 @@
 @import "{{ site.theme }}";
 
 body {
+  margin: 0;
   padding: 36px 40px;
 }
 
@@ -83,6 +84,7 @@ footer p {
   .wrapper {
     display: grid;
     grid-template-columns: 270px minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
     column-gap: 70px;
     align-items: start;
   }
@@ -112,9 +114,22 @@ footer p {
   }
 }
 
-@media screen and (max-width: 960px) {
+@media print, screen and (max-width: 960px) {
   body {
     padding: 24px 20px;
+  }
+
+  div.wrapper {
+    width: auto;
+    margin: 0;
+  }
+
+  header,
+  section,
+  footer {
+    float: none;
+    position: static;
+    width: auto;
   }
 
   header {
@@ -132,7 +147,7 @@ footer p {
   }
 
   section {
-    width: auto;
+    padding-bottom: 20px;
   }
 }
 
