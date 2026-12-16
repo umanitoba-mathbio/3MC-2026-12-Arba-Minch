@@ -7,7 +7,7 @@ This course introduces the theory and applications of structured partial differe
 ## Material
 
 - [GitHub folder](https://github.com/umanitoba-mathbio/3MC-2026-12-Arba-Minch/tree/main/patrick-tchepmo-djomegni)
-- [Lecture 1: Introduction, motivating applications, derivation of McKendrick–von Foerster equation](Structured%20Models%20in%20Biology%20-%20Part%20I.pdf)
+- [Lecture 1: Introduction, motivating applications, derivation of McKendrick–von Foerster equation](patrick-lecture01-mckendrick-von-foerster.pdf)
 
 ---
 
