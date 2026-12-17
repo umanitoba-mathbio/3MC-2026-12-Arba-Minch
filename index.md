@@ -20,9 +20,9 @@ All files are also accessible directly in the [GitHub repository](https://github
 **Stéphanie Portet**  
 [Mathematical Modelling as an Investigation Tool](stephanie-portet/)
 
-- [Lecture 1: Introduction to Mathematical Modelling — Workflow and Basic Concepts](stephanie-portet/Portet_2026_1.pdf)
-- [Lecture 2: Writing a Model](stephanie-portet/Portet_2026_2.pdf)
-{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/stephanie-portet/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' or file.name == 'Portet_2026_1.pdf' or file.name == 'Portet_2026_2.pdf' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
+- [Lecture 1: Introduction to Mathematical Modelling — Workflow and Basic Concepts](stephanie-portet/stephanie-lecture01-intro-modelling.pdf)
+- [Lecture 2: Writing a Model](stephanie-portet/stephanie-lecture02-writing-a-model.pdf)
+{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/stephanie-portet/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' or file.name == 'stephanie-lecture01-intro-modelling.pdf' or file.name == 'stephanie-lecture02-writing-a-model.pdf' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
 {% endunless %}{% endif %}{% endfor %}{% endcapture %}{% assign course_list = course_list | strip %}{% if course_list != "" %}
 
 <ul>
@@ -67,8 +67,8 @@ All files are also accessible directly in the [GitHub repository](https://github
 **James Watmough**  
 [Introduction to Mathematical Epidemiology and Immunology](james-watmough/)
 
-- [Lecture 1: Simple Stochastic Processes and Associated ODE Models](james-watmough/ethiopia2026-lec1.pdf)
-{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/james-watmough/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' or file.name == 'ethiopia2026-lec1.pdf' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
+- [Lecture 1: Simple Stochastic Processes and Associated ODE Models](james-watmough/james-lecture01-stochastic-processes-ode.pdf)
+{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/james-watmough/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' or file.name == 'james-lecture01-stochastic-processes-ode.pdf' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
 {% endunless %}{% endif %}{% endfor %}{% endcapture %}{% assign course_list = course_list | strip %}{% if course_list != "" %}
 
 <ul>
@@ -92,7 +92,9 @@ All files are also accessible directly in the [GitHub repository](https://github
 
 **Legesse Lemecha Obsu**  
 [An Introduction to Optimal Control Theory and Its Applications in Public Health and Ecology](legesse-lemecha-obsu/)
-{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/legesse-lemecha-obsu/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
+
+- [Lecture 1: Foundations of Optimal Control Theory and Basic Concepts](legesse-lemecha-obsu/legesse-lecture01-optimal-control-foundations.pdf)
+{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/legesse-lemecha-obsu/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' or file.name == 'legesse-lecture01-optimal-control-foundations.pdf' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
 {% endunless %}{% endif %}{% endfor %}{% endcapture %}{% assign course_list = course_list | strip %}{% if course_list != "" %}
 
 <ul>
@@ -105,8 +107,8 @@ All files are also accessible directly in the [GitHub repository](https://github
 **Patrick Tchepmo Djomegni**  
 [Structured Models in Biology](patrick-tchepmo-djomegni/)
 
-- [Lecture 1: Introduction, motivating applications, derivation of McKendrick–von Foerster equation](patrick-tchepmo-djomegni/Structured%20Models%20in%20Biology%20-%20Part%20I.pdf)
-{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/patrick-tchepmo-djomegni/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' or file.name == 'Structured Models in Biology - Part I.pdf' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
+- [Lecture 1: Introduction, motivating applications, derivation of McKendrick–von Foerster equation](patrick-tchepmo-djomegni/patrick-lecture01-mckendrick-von-foerster.pdf)
+{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/patrick-tchepmo-djomegni/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' or file.name == 'patrick-lecture01-mckendrick-von-foerster.pdf' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
 {% endunless %}{% endif %}{% endfor %}{% endcapture %}{% assign course_list = course_list | strip %}{% if course_list != "" %}
 
 <ul>
