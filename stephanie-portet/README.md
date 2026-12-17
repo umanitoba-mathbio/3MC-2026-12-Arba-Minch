@@ -9,6 +9,7 @@ Mathematical modelling has become an indispensable tool for investigating comple
 - [GitHub folder](https://github.com/umanitoba-mathbio/3MC-2026-12-Arba-Minch/tree/main/stephanie-portet)
 - [Lecture 1: Introduction to Mathematical Modelling — Workflow and Basic Concepts](stephanie-lecture01-intro-modelling.pdf)
 - [Lecture 2: Writing a Model](stephanie-lecture02-writing-a-model.pdf)
+- [Lecture 3: Mathematical Analysis of ODE Models](stephanie-lecture03-ode-analysis.pdf)
 
 ---
 

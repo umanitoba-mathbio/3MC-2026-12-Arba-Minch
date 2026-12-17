@@ -22,7 +22,8 @@ All files are also accessible directly in the [GitHub repository](https://github
 
 - [Lecture 1: Introduction to Mathematical Modelling — Workflow and Basic Concepts](stephanie-portet/stephanie-lecture01-intro-modelling.pdf)
 - [Lecture 2: Writing a Model](stephanie-portet/stephanie-lecture02-writing-a-model.pdf)
-{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/stephanie-portet/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' or file.name == 'stephanie-lecture01-intro-modelling.pdf' or file.name == 'stephanie-lecture02-writing-a-model.pdf' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
+- [Lecture 3: Mathematical Analysis of ODE Models](stephanie-portet/stephanie-lecture03-ode-analysis.pdf)
+{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/stephanie-portet/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' or file.name == 'stephanie-lecture01-intro-modelling.pdf' or file.name == 'stephanie-lecture02-writing-a-model.pdf' or file.name == 'stephanie-lecture03-ode-analysis.pdf' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
 {% endunless %}{% endif %}{% endfor %}{% endcapture %}{% assign course_list = course_list | strip %}{% if course_list != "" %}
 
 <ul>
@@ -34,7 +35,9 @@ All files are also accessible directly in the [GitHub repository](https://github
 
 **Sophie Dabo**  
 [Introduction to Statistical and Machine Learning](sophie-dabo/)
-{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/sophie-dabo/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
+
+- [Lecture 1: From Statistical Modelling to Learning](sophie-dabo/sophie-lecture01-statistical-modelling-to-learning.pdf)
+{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/sophie-dabo/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' or file.name == 'sophie-lecture01-statistical-modelling-to-learning.pdf' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
 {% endunless %}{% endif %}{% endfor %}{% endcapture %}{% assign course_list = course_list | strip %}{% if course_list != "" %}
 
 <ul>
