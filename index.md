@@ -36,8 +36,8 @@ All files are also accessible directly in the [GitHub repository](https://github
 **Sophie Dabo**  
 [Introduction to Statistical and Machine Learning](sophie-dabo/)
 
-- [Lecture 1: From Statistical Modelling to Learning](sophie-dabo/sophie-lecture01-statistical-modelling-to-learning.pdf)
-{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/sophie-dabo/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' or file.name == 'sophie-lecture01-statistical-modelling-to-learning.pdf' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
+- [Lecture 1: From Statistical Modelling to Learning](sophie-dabo/sophie-lecture01-statistical-modelling-to-learning.pdf) ([Jupyter notebook](https://github.com/umanitoba-mathbio/3MC-2026-12-Arba-Minch/blob/main/sophie-dabo/lecture1.ipynb) · [dataset `birthwt.csv`](sophie-dabo/birthwt.csv))
+{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/sophie-dabo/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' or file.name == 'sophie-lecture01-statistical-modelling-to-learning.pdf' or file.name == 'lecture1.ipynb' or file.name == 'birthwt.csv' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
 {% endunless %}{% endif %}{% endfor %}{% endcapture %}{% assign course_list = course_list | strip %}{% if course_list != "" %}
 
 <ul>
@@ -83,7 +83,9 @@ All files are also accessible directly in the [GitHub repository](https://github
 
 **Mohammed Yiha Dawed**  
 [Introduction to Mathematical Ecology and Analysis](mohammed-yiha-dawed/)
-{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/mohammed-yiha-dawed/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
+
+- [Lecture 1: Introduction to Mathematical Ecology and Population Growth Models](mohammed-yiha-dawed/mohammed-yiha-lecture01-intro-math-ecology.pdf)
+{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/mohammed-yiha-dawed/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' or file.name == 'mohammed-yiha-lecture01-intro-math-ecology.pdf' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
 {% endunless %}{% endif %}{% endfor %}{% endcapture %}{% assign course_list = course_list | strip %}{% if course_list != "" %}
 
 <ul>

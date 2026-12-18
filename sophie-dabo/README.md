@@ -7,7 +7,7 @@ This course offers an introduction to statistical and machine learning, integrat
 ## Material
 
 - [GitHub folder](https://github.com/umanitoba-mathbio/3MC-2026-12-Arba-Minch/tree/main/sophie-dabo)
-- [Lecture 1: From Statistical Modelling to Learning](sophie-lecture01-statistical-modelling-to-learning.pdf)
+- [Lecture 1: From Statistical Modelling to Learning](sophie-lecture01-statistical-modelling-to-learning.pdf) ([Jupyter notebook](https://github.com/umanitoba-mathbio/3MC-2026-12-Arba-Minch/blob/main/sophie-dabo/lecture1.ipynb) · [dataset `birthwt.csv`](birthwt.csv))
 
 ---
 
