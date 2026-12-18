@@ -99,7 +99,8 @@ All files are also accessible directly in the [GitHub repository](https://github
 [An Introduction to Optimal Control Theory and Its Applications in Public Health and Ecology](legesse-lemecha-obsu/)
 
 - [Lecture 1: Foundations of Optimal Control Theory and Basic Concepts](legesse-lemecha-obsu/legesse-lecture01-optimal-control-foundations.pdf)
-{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/legesse-lemecha-obsu/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' or file.name == 'legesse-lecture01-optimal-control-foundations.pdf' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
+- [Lecture 2: Computational Method and Applications in Public Health and Ecology](legesse-lemecha-obsu/legesse-lecture02-computational-method-applications.pdf)
+{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/legesse-lemecha-obsu/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' or file.name == 'legesse-lecture01-optimal-control-foundations.pdf' or file.name == 'legesse-lecture02-computational-method-applications.pdf' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
 {% endunless %}{% endif %}{% endfor %}{% endcapture %}{% assign course_list = course_list | strip %}{% if course_list != "" %}
 
 <ul>

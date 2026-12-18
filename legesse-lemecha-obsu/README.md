@@ -8,6 +8,7 @@ Optimal control theory provides a mathematical framework for designing effective
 
 - [GitHub folder](https://github.com/umanitoba-mathbio/3MC-2026-12-Arba-Minch/tree/main/legesse-lemecha-obsu)
 - [Lecture 1: Foundations of Optimal Control Theory and Basic Concepts](legesse-lecture01-optimal-control-foundations.pdf)
+- [Lecture 2: Computational Method and Applications in Public Health and Ecology](legesse-lecture02-computational-method-applications.pdf)
 
 ---
 
