@@ -7,8 +7,7 @@ The aim of this mini course is to offer an introduction to mathematical ecology 
 ## Material
 
 - [GitHub folder](https://github.com/umanitoba-mathbio/3MC-2026-12-Arba-Minch/tree/main/mohammed-yiha-dawed)
-
-Material will be added here.
+- [Lectures](mohammed-yiha-lectures-intro-math-ecology.pdf)
 
 ---
 
