@@ -84,8 +84,8 @@ All files are also accessible directly in the [GitHub repository](https://github
 **Mohammed Yiha Dawed**  
 [Introduction to Mathematical Ecology and Analysis](mohammed-yiha-dawed/)
 
-- [Lecture 1: Introduction to Mathematical Ecology and Population Growth Models](mohammed-yiha-dawed/mohammed-yiha-lecture01-intro-math-ecology.pdf)
-{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/mohammed-yiha-dawed/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' or file.name == 'mohammed-yiha-lecture01-intro-math-ecology.pdf' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
+- [Lectures](mohammed-yiha-dawed/mohammed-yiha-lectures-intro-math-ecology.pdf)
+{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/mohammed-yiha-dawed/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' or file.name == 'mohammed-yiha-lectures-intro-math-ecology.pdf' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
 {% endunless %}{% endif %}{% endfor %}{% endcapture %}{% assign course_list = course_list | strip %}{% if course_list != "" %}
 
 <ul>
