@@ -8,6 +8,7 @@ This course introduces the theory and applications of structured partial differe
 
 - [GitHub folder](https://github.com/umanitoba-mathbio/3MC-2026-12-Arba-Minch/tree/main/patrick-tchepmo-djomegni)
 - [Lecture 1: Introduction, motivating applications, derivation of McKendrick–von Foerster equation](patrick-lecture01-mckendrick-von-foerster.pdf)
+- [Lecture 2: Transport equation on R and R+, Renewal problem](patrick-lecture02-transport-equation-renewal.pdf)
 
 ---
 
