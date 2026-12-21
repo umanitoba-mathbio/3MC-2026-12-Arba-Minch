@@ -10,6 +10,7 @@ Mathematical modelling has become an indispensable tool for investigating comple
 - [Lecture 1: Introduction to Mathematical Modelling — Workflow and Basic Concepts](stephanie-lecture01-intro-modelling.pdf)
 - [Lecture 2: Writing a Model](stephanie-lecture02-writing-a-model.pdf)
 - [Lecture 3: Mathematical Analysis of ODE Models](stephanie-lecture03-ode-analysis.pdf)
+- [Lecture 4: Model Calibration and Selection](stephanie-lecture04-model-calibration-selection.pdf)
 
 ---
 
