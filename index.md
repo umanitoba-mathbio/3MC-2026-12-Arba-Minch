@@ -72,8 +72,9 @@ All files are also accessible directly in the [GitHub repository](https://github
 **James Watmough**  
 [Introduction to Mathematical Epidemiology and Immunology](james-watmough/)
 
-- [Lecture 1: Simple Stochastic Processes and Associated ODE Models](james-watmough/james-lecture01-stochastic-processes-ode.pdf)
-{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/james-watmough/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' or file.name == 'james-lecture01-stochastic-processes-ode.pdf' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
+- [Lectures 1 and 2: A Stochastic Introduction to Mathematical Epidemiology I](james-watmough/ethiopia2026-lec1-2.pdf)
+- [Lecture 3: Introduction to Mathematical Epidemiology II](james-watmough/ethiopia2026-lec3.pdf)
+{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/james-watmough/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' or file.name == 'ethiopia2026-lec1-2.pdf' or file.name == 'ethiopia2026-lec3.pdf' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
 {% endunless %}{% endif %}{% endfor %}{% endcapture %}{% assign course_list = course_list | strip %}{% if course_list != "" %}
 
 <ul>

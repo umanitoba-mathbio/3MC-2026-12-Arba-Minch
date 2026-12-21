@@ -7,7 +7,8 @@ My main objective with this four-lecture sequence is to introduce some of the co
 ## Material
 
 - [GitHub folder](https://github.com/umanitoba-mathbio/3MC-2026-12-Arba-Minch/tree/main/james-watmough)
-- [Lecture 1: Simple Stochastic Processes and Associated ODE Models](james-lecture01-stochastic-processes-ode.pdf)
+- [Lectures 1 and 2: A Stochastic Introduction to Mathematical Epidemiology I](ethiopia2026-lec1-2.pdf)
+- [Lecture 3: Introduction to Mathematical Epidemiology II](ethiopia2026-lec3.pdf)
 
 ---
 
