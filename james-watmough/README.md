@@ -10,6 +10,7 @@ My main objective with this four-lecture sequence is to introduce some of the co
 - [Lectures 1 and 2: A Stochastic Introduction to Mathematical Epidemiology I](james-lecture01-02-stochastic-intro-math-epidemiology.pdf)
 - [Lecture 3: Introduction to Mathematical Epidemiology II](james-lecture03-intro-math-epidemiology-2.pdf)
 - [Lecture 4: Introduction to Mathematical Immunology](james-lecture04-intro-math-immunology.pdf)
+- [James Watmough's teaching page](https://jameswatmough.github.io/teaching/)
 
 ---
 
