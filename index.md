@@ -121,7 +121,8 @@ All files are also accessible directly in the [GitHub repository](https://github
 
 - [Lecture 1: Introduction, motivating applications, derivation of McKendrick–von Foerster equation](patrick-tchepmo-djomegni/patrick-lecture01-mckendrick-von-foerster.pdf)
 - [Lecture 2: Transport equation on R and R+, Renewal problem](patrick-tchepmo-djomegni/patrick-lecture02-transport-equation-renewal.pdf)
-{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/patrick-tchepmo-djomegni/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' or file.name == 'patrick-lecture01-mckendrick-von-foerster.pdf' or file.name == 'patrick-lecture02-transport-equation-renewal.pdf' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
+- [Examples of structured population models in biology: from structured population dynamics to fragmentation and coagulation](patrick-tchepmo-djomegni/florence-structured-population-models.pdf) (by Florence Hubert)
+{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/patrick-tchepmo-djomegni/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' or file.name == 'patrick-lecture01-mckendrick-von-foerster.pdf' or file.name == 'patrick-lecture02-transport-equation-renewal.pdf' or file.name == 'florence-structured-population-models.pdf' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
 {% endunless %}{% endif %}{% endfor %}{% endcapture %}{% assign course_list = course_list | strip %}{% if course_list != "" %}
 
 <ul>
