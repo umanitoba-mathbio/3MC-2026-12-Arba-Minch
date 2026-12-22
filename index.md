@@ -75,7 +75,9 @@ All files are also accessible directly in the [GitHub repository](https://github
 
 - [Lectures 1 and 2: A Stochastic Introduction to Mathematical Epidemiology I](james-watmough/james-lecture01-02-stochastic-intro-math-epidemiology.pdf)
 - [Lecture 3: Introduction to Mathematical Epidemiology II](james-watmough/james-lecture03-intro-math-epidemiology-2.pdf)
-{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/james-watmough/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' or file.name == 'james-lecture01-02-stochastic-intro-math-epidemiology.pdf' or file.name == 'james-lecture03-intro-math-epidemiology-2.pdf' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
+- [Lecture 4: Introduction to Mathematical Immunology](james-watmough/james-lecture04-intro-math-immunology.pdf)
+- [James Watmough's teaching page](https://jameswatmough.github.io/teaching/)
+{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/james-watmough/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' or file.name == 'james-lecture01-02-stochastic-intro-math-epidemiology.pdf' or file.name == 'james-lecture03-intro-math-epidemiology-2.pdf' or file.name == 'james-lecture04-intro-math-immunology.pdf' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
 {% endunless %}{% endif %}{% endfor %}{% endcapture %}{% assign course_list = course_list | strip %}{% if course_list != "" %}
 
 <ul>
