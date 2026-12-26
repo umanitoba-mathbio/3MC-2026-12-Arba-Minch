@@ -134,7 +134,9 @@ All files are also accessible directly in the [GitHub repository](https://github
 
 **Mohammed Abebe**  
 [Introduction to Python for Machine Learning](mohammed-abebe/)
-{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/mohammed-abebe/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
+
+- [Lectures 1–3](mohammed-abebe/mohammed-abebe-lectures-python-ml.pdf)
+{% capture course_list %}{% for file in site.static_files %}{% if file.path contains '/mohammed-abebe/' and file.extname != '.md' %}{% unless file.path contains '/FIGS/' or file.path contains '/figs/' or file.name == 'mohammed-abebe-lectures-python-ml.pdf' %}  <li><a href="{{ file.path | relative_url }}">{{ file.name }}</a></li>
 {% endunless %}{% endif %}{% endfor %}{% endcapture %}{% assign course_list = course_list | strip %}{% if course_list != "" %}
 
 <ul>

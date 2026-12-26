@@ -11,8 +11,7 @@ Throughout the lecture series, conceptual explanation is combined with guided pr
 ## Material
 
 - [GitHub folder](https://github.com/umanitoba-mathbio/3MC-2026-12-Arba-Minch/tree/main/mohammed-abebe)
-
-Material will be added here.
+- [Lectures 1–3](mohammed-abebe-lectures-python-ml.pdf)
 
 ---
 
